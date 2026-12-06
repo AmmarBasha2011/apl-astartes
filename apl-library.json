@@ -1,0 +1,20 @@
+{
+  "name": "astartes",
+  "package": "astartes",
+  "version": "1.0.0",
+  "title": "مكتبة astartes — مكتبة astartes للغة APL للغة APL",
+  "description": "مكتبة astartes للغة APL. كلمات عربية للغة APL تلف حزمة astartes.",
+  "entry": "astartes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "astartes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "astartes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-astartes"
+}
