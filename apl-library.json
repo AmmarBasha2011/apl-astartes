@@ -3,7 +3,7 @@
  "package": "astartes",
  "version": "1.0.0",
  "title": "مكتبة astartes للغة APL",
- "description": "مكتبة astartes للغة APL. كلمات عربية للغة APL تلف حزمة astartes.",
+ "description": "تقسيم البيانات إلى تدريب واختبار بأسماء عربية: إعداد العينات واختيار مؤشراتها.",
  "entry": "astartes_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
